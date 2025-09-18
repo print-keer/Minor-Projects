@@ -1,0 +1,15 @@
+[submodule "Guess-the-number-py"]
+	path = Guess-the-number-py
+	url = https://github.com/print-keer/Guess-the-number-py.git
+[submodule "IRIS-Flower-Classification"]
+	path = IRIS-Flower-Classification
+	url = https://github.com/print-keer/IRIS-Flower-Classification.git
+[submodule "House-Price-Prediction"]
+	path = House-Price-Prediction
+	url = https://github.com/print-keer/House-Price-Prediction.git
+[submodule "Hackathon1_gitam"]
+	path = Hackathon1_gitam
+	url = https://github.com/print-keer/Hackathon1_gitam.git
+[submodule "Sentiment_Analysis-Movie-Review-"]
+	path = Sentiment_Analysis-Movie-Review-
+	url = https://github.com/print-keer/Sentiment_Analysis-Movie-Review-.git
